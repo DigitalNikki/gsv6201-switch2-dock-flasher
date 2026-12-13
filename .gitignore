@@ -1,0 +1,30 @@
+Compiled binaries and object files
+
+*.exe
+*.o
+*.obj
+*.out
+*.elf
+*.map
+
+Firmware images, backups, and raw dumps
+
+*.bin
+*.hex
+*.uf2
+*.zip
+
+Reverse-engineering databases and exports
+
+*.gpr
+*.rep/
+C-C+/
+extracted/
+*_headers.txt
+
+Local toolchains and editor files
+
+w64devkit/
+.vscode/
+*.swp
+*.tmp
